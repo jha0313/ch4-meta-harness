@@ -1,0 +1,11 @@
+# 시크릿 — 실제 키가 든 .env는 절대 커밋하지 말 것 (.env.example만 공유)
+.env
+
+# 파이썬 venv / 캐시
+.venv/
+__pycache__/
+*.pyc
+
+# 작업 산출물 (중간 파일)
+_workspace/
+_workspace_prev/
